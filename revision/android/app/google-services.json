@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164501071918",
+    "project_id": "biteup-50b72",
+    "storage_bucket": "biteup-50b72.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164501071918:android:ca95fc7fd10319672297bf",
+        "android_client_info": {
+          "package_name": "com.biteup.haseeb"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5CavyhYALASFSRzx3jeEwGn912uqAwxs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
